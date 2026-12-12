@@ -94,4 +94,4 @@ student-grade-analyzer/
 
 ## Author
 
-<Your Name> – [LinkedIn](https://www.linkedin.com/in/your-profile)
+<Your Iniya> – [LinkedIn](https://www.linkedin.com/in/iniya-s-238280386/)
